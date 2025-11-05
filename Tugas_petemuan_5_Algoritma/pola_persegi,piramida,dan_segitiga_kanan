@@ -1,0 +1,35 @@
+# Program Menampilkan Pola Persegi, Piramida, dan Segitiga Kanan
+# Oleh: Lesty Amelya
+
+def persegi(n):
+    print("\nPola Persegi:")
+    for i in range(n):
+        print("* " * n)
+
+def piramida(n):
+    print("\nPola Piramida:")
+    for i in range(1, n+1):
+        print(" " * (n - i) + "* " * i)
+
+def segitiga_kanan(n):
+    print("\nPola Segitiga Kanan:")
+    for i in range(1, n+1):
+        print("* " * i)
+
+# Program utama
+print("=== Program Pola Bentuk ===")
+print("1. Persegi")
+print("2. Piramida")
+print("3. Segitiga Kanan")
+
+pilihan = int(input("Pilih bentuk (1-3): "))
+n = int(input("Masukkan ukuran pola: "))
+
+if pilihan == 1:
+    persegi(n)
+elif pilihan == 2:
+    piramida(n)
+elif pilihan == 3:
+    segitiga_kanan(n)
+else:
+    print("Pilihan tidak valid!")

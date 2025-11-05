@@ -1,0 +1,24 @@
+#pola bintang siku siku
+for i in range(1, 6):
+    print("*" * i)
+#Segitiga terbalik
+for i in range(5, 0, -1):
+    print("*" * i)
+#Segitiga rata tengah
+for i in range(1, 6):
+    print(" " * (5 - i) + "*" * (2 * i - 1))
+#Poola angka
+for i in range(1, 6):
+    for j in range(1, i + 1):
+        print(j, end=" ")
+    print()
+#angka tetap perbaris
+for i in range(1, 6):
+    for j in range(i):
+        print(i, end=" ")
+    print()
+#angka menurun
+for i in range(5, 0, -1):
+    for j in range(1, i + 1):
+        print(j, end=" ")
+    print()
